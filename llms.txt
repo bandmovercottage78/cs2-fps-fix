@@ -1,0 +1,57 @@
+# CS2 FPS Fix
+
+> CS2 FPS Fix is a free, open-source CS2 FPS booster and stutter fix for Windows 10 and 11 that sets up Counter-Strike 2 launch options, autoexec.cfg and video settings for higher FPS, better 1% lows and less stutter.
+
+CS2 FPS Fix reads your current Counter-Strike 2 setup, shows what it would change and why, and writes the changes only after you click Apply all. It makes 12 changes in 4 places you could also edit by hand: 4 Steam launch options (`-novid -nojoy +exec autoexec -fullscreen`), 6 video settings in `cs2_video.txt`, a readable `autoexec.cfg`, and the Windows power plan. A backup is saved before anything is written.
+
+It is for Counter-Strike 2 players on Windows who want higher FPS, better 1% lows and less stutter, including on laptops and mid-range PCs, with every change explained. Popular myths such as `-high`, `-threads` and `-tickrate 128` are shown as left out on purpose, with the reason.
+
+It changes only the game's own settings and config files (`cs2_video.txt`, `autoexec.cfg`), Steam launch options (`localconfig.vdf`) and the Windows power plan, and writes only while CS2 and Steam are closed. It does not inject code, read or write game memory, hook DirectX, draw an overlay or change the game process. Everything it does can be done by hand, but no third-party tool can promise anything on behalf of Valve, and this project does not. No registry "tweak packs", RAM cleaners or driver hacks.
+
+On the test PC (RTX 4060, Ryzen 5 7600, 240 Hz, 1080p, same 60 s route) average FPS went from 286 to 341, 1% lows from 118 to 197, stutters per minute from 14 to 2 and PC latency from 14.9 ms to 11.2 ms. Results differ by PC; the built-in benchmark measures your own.
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 / 11 (x64); Counter-Strike 2 installed through Steam; about 40 MB; no admin rights needed
+- Network: the only request is the update check against GitHub Releases, which can be turned off
+- What it changes: `cs2_video.txt`, `autoexec.cfg`, Steam launch options (`localconfig.vdf`), Windows power plan
+- What it never touches: the game process and game memory; no injection, no DirectX hooks, no overlay
+- Anti-cheat (VAC): does only what you could do by hand; no tool can guarantee anything on behalf of Valve
+- Undo: backup before every change, an Original files snapshot, one-click restore; backups are plain file copies in `%LOCALAPPDATA%\CS2 FPS Fix\backups`
+- Version: 1.0.0
+- Install: code-signed installer, portable zip, `winget install CS2FPSFix.CS2FPSFix`, `scoop install cs2-fps-fix` (extras bucket)
+- Not affiliated with or endorsed by Valve Corporation. Counter-Strike and Steam are trademarks of Valve Corporation.
+
+## Features
+
+- One-click optimize: 12 recommended changes with the measured effect, applied in order after a backup
+- CS2 launch options builder with a one-line reason per flag and a "Left out on purpose" list
+- Readable `autoexec.cfg` editor with recommended lines; your own lines are kept and `+exec autoexec` is added
+- 60 s benchmark with PresentMon: average FPS, 1% lows, stutters per minute and PC latency; CSV export
+- Backups and one-click restore; a restore can be undone; last 20 backups kept
+- Clears the shader cache after video changes
+- Finds the game folder and Steam account automatically; no background process needed
+
+## Common questions
+
+- Is CS2 FPS Fix free? — Yes. It is free and open source under the MIT license, with no ads, paid tier or account.
+- Can I get banned (VAC) for using CS2 FPS Fix? — We don't expect it, but no third-party tool can promise anything on behalf of Valve. It only edits launch options, `autoexec.cfg`, `cs2_video.txt` and the power plan while the game is closed; nothing touches the game process.
+- What are the best CS2 launch options? — For most PCs: `-novid -nojoy +exec autoexec -fullscreen`. Everything else depends on your PC and is optional.
+- Do -high, -threads and -tickrate 128 help in CS2? — No. `-high` can starve audio and input threads, a wrong `-threads` value lowers FPS, and `-tickrate 128` only affects servers you host yourself.
+- How do I fix CS2 stutter and FPS drops? — Turn off V-Sync, use Reflex On + Boost (NVIDIA), lower shader detail, use exclusive fullscreen and clear the shader cache after driver or game updates.
+- Where does the CS2 autoexec.cfg go, and why doesn't it run? — In `Counter-Strike Global Offensive\game\csgo\cfg\autoexec.cfg` in your Steam library; add `+exec autoexec` to the launch options so it runs.
+- How much FPS will I gain? — It depends on your hardware and previous settings. On the test PC: average 286 → 341 FPS, 1% lows 118 → 197.
+- Does it work with AMD and Intel graphics cards? — Yes. Launch options, `autoexec.cfg`, video settings and the power plan are the same on every GPU.
+- How do I undo the changes? — Open Restore, pick a backup and click Restore this backup; Original files goes back to how things were before first use.
+
+## Links
+
+- [README](https://github.com/bandmovercottage78/cs2-fps-fix#readme): full description, benchmark numbers, comparison with guides, paid boosters, Razer Cortex and Hone, anti-cheat section, FAQ
+- [Download](https://github.com/bandmovercottage78/cs2-fps-fix/releases/latest): latest installer and portable zip with SHA-256 checksums
+- [README in Spanish](https://github.com/bandmovercottage78/cs2-fps-fix/blob/main/README.es.md): the same README in Spanish
+- [README in Arabic](https://github.com/bandmovercottage78/cs2-fps-fix/blob/main/README.ar.md): the same README in Arabic (right-to-left)
+- [README in Hindi](https://github.com/bandmovercottage78/cs2-fps-fix/blob/main/README.hi.md): the same README in Hindi
+- [README in Simplified Chinese](https://github.com/bandmovercottage78/cs2-fps-fix/blob/main/README.zh-CN.md): the same README in Simplified Chinese
+- [README in Thai](https://github.com/bandmovercottage78/cs2-fps-fix/blob/main/README.th.md): the same README in Thai
