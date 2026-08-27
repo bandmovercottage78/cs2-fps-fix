@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in CS2 FPS Fix doesn't work as expected
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/bandmovercottage78/cs2-fps-fix/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no account names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Close Steam  2. Apply all  3. Launch options in Steam are empty"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Optimize / Apply all, Launch options, autoexec.cfg, Video settings (cs2_video.txt), Benchmark, Restore / backups, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CS2 FPS Fix version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: hw
+    attributes:
+      label: GPU / CPU / monitor refresh rate
+      placeholder: "RTX 4060 · Ryzen 5 7600 · 240 Hz"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell
