@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">CS2 FPS Fix — free FPS boost and stutter fix for Counter-Strike 2</title>
+  <desc id="d">Free open-source Windows app that tunes Counter-Strike 2 launch options, autoexec.cfg and video settings. Average FPS 286 to 341, 1% low 118 to 197 on an RTX 4060 and Ryzen 5 7600.</desc>
+  <style>
+    .d{opacity:0;animation:in .5s ease-out forwards}
+    .d0{animation-delay:.6s} .d1{animation-delay:.75s} .d2{animation-delay:.9s} .d3{animation-delay:1.05s}
+    @keyframes in{to{opacity:1}}
+  </style>
+  <rect width="1280" height="400" fill="#0b0a09"/>
+  <g transform="translate(64 72)">
+    <rect width="36" height="36" rx="10.5" fill="#f5a524"/>
+    <path d="M12 24 16.5 18.75l3 3L24 13.5" fill="none" stroke="#1d1300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="25" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#efece6">CS2 FPS Fix</text>
+  </g>
+  <text font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#efece6" letter-spacing="-1.2">
+    <tspan x="62" y="212">Free FPS boost and</tspan><tspan x="62" y="266">stutter fix for CS2</tspan>
+  </text>
+  <text x="64" y="318" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="500" fill="#a19c92">Open source · Windows 10 and 11</text>
+
+  <path d="M652.5 400.5V70.5a14 14 0 0 1 14-14H1281V401Z" fill="#0f0e0c" stroke="#26241f"/>
+  <text x="684" y="114" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="#efece6" letter-spacing="-.5">Fix stutter and low 1% lows</text>
+  <text x="684" y="142" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#a19c92">12 changes ready · a backup is saved before anything is written</text>
+  <rect x="684.5" y="160.5" width="956" height="118" rx="14" fill="#161512" stroke="#26241f"/>
+  <text x="704.0" y="194" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#a19c92">Average FPS</text>
+  <text x="704.0" y="235" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-weight="700" fill="#efece6"><tspan font-size="28" letter-spacing="-.5">341</tspan><tspan dx="6" font-size="13" font-weight="500" fill="#66625a">was 286</tspan></text>
+  <text class="d d0" x="704.0" y="258" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f5a524">+19%</text>
+  <line x1="923.0" x2="923.0" y1="160" y2="278" stroke="#26241f"/>
+  <text x="943.0" y="194" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#a19c92">1% low</text>
+  <text x="943.0" y="235" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-weight="700" fill="#efece6"><tspan font-size="28" letter-spacing="-.5">197</tspan><tspan dx="6" font-size="13" font-weight="500" fill="#66625a">was 118</tspan></text>
+  <text class="d d1" x="943.0" y="258" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f5a524">+67%</text>
+  <line x1="1162.0" x2="1162.0" y1="160" y2="278" stroke="#26241f"/>
+  <text x="1182.0" y="194" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#a19c92">Stutters per minute</text>
+  <text x="1182.0" y="235" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-weight="700" fill="#efece6"><tspan font-size="28" letter-spacing="-.5">2</tspan><tspan dx="6" font-size="13" font-weight="500" fill="#66625a">was 14</tspan></text>
+  <text class="d d2" x="1182.0" y="258" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f5a524">−86%</text>
+  <line x1="1401.0" x2="1401.0" y1="160" y2="278" stroke="#26241f"/>
+  <text x="1421.0" y="194" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#a19c92">PC latency</text>
+  <text x="1421.0" y="235" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-weight="700" fill="#efece6"><tspan font-size="28" letter-spacing="-.5">11.2</tspan><tspan dx="6" font-size="13" font-weight="500" fill="#66625a">ms · was 14.9</tspan></text>
+  <text class="d d3" x="1421.0" y="258" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f5a524">−3.7 ms</text>
+  <rect x="684.5" y="300.5" width="470" height="200" rx="14" fill="#161512" stroke="#26241f"/>
+  <text x="704" y="334" font-family="Manrope,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#efece6">Launch options</text>
+  <rect x="704.5" y="352.5" width="429" height="42" rx="10" fill="#0f0e0c" stroke="#26241f"/>
+  <text x="718" y="378" font-family="'JetBrains Mono',Consolas,SFMono-Regular,Menlo,monospace" font-size="12.5" fill="#efece6">-novid -nojoy +exec autoexec -fullscreen</text>
+</svg>
