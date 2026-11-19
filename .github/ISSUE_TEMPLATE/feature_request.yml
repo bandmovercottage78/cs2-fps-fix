@@ -1,0 +1,30 @@
+name: Feature or setting request
+description: Suggest a feature, or a CS2 setting / launch flag the app should recommend
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "My 1% lows drop when…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed change
+      description: For settings and launch flags, describe what it does and what it changes in the game files.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or measurement
+      description: A benchmark before/after (the app's CSV export works), patch notes or another reliable source. Settings without a source are not added.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The change only touches game settings, config files, launch options or Windows options (no game process access)
+          required: true

@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+    about: Fastest way to get help with settings and benchmarks.
+  - name: Ideas and votes
+    url: https://github.com/bandmovercottage78/cs2-fps-fix/discussions/categories/ideas
+    about: Upvote ideas from the community.
+  - name: Security vulnerability
+    url: https://github.com/bandmovercottage78/cs2-fps-fix/security/advisories/new
+    about: Please report security issues privately.
