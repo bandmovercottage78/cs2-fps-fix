@@ -352,7 +352,6 @@ CS2 FPS Fix 的设计原则就是不碰游戏本身：
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-26241f?style=flat-square&labelColor=161512" alt="PresentMon">
 </p>
 
-界面设计源文件位于 [`design/`](design/DESIGN.md)。本 README 中的所有截图和 GIF 都由它渲染生成。
 
 <a id="contributing"></a>
 ## 参与贡献

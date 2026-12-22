@@ -354,7 +354,6 @@ CS2 FPS Fix أداة مجانية ومفتوحة المصدر لزيادة FPS �
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-26241f?style=flat-square&labelColor=161512" alt="PresentMon">
 </p>
 
-مصدر تصميم الواجهة موجود في [`design/`](design/DESIGN.md). وكل لقطات الشاشة وصور GIF في هذا الملف مولَّدة منه.
 
 <a id="contributing"></a>
 ## المساهمة

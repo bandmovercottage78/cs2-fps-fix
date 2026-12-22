@@ -337,7 +337,6 @@ Ideas y votos en [Discussions](https://github.com/bandmovercottage78/cs2-fps-fix
 <img src="https://img.shields.io/badge/PresentMon-tiempos%20de%20fotograma-26241f?style=flat-square&labelColor=161512" alt="PresentMon">
 </p>
 
-El código fuente del diseño de la interfaz está en [`design/`](design/DESIGN.md). Todas las capturas y GIF de este README se generan a partir de él.
 
 ## Cómo contribuir
 

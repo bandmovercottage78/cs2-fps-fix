@@ -352,7 +352,6 @@ CS2 FPS Fix इस तरह बनाया गया है कि वह ग�
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-26241f?style=flat-square&labelColor=161512" alt="PresentMon">
 </p>
 
-UI design का source [`design/`](design/DESIGN.md) में है। इस README का हर screenshot और GIF उसी से render किया गया है।
 
 <a id="contributing"></a>
 ## योगदान करें

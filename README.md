@@ -337,7 +337,6 @@ Ideas and votes in [Discussions](https://github.com/bandmovercottage78/cs2-fps-f
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-26241f?style=flat-square&labelColor=161512" alt="PresentMon">
 </p>
 
-The UI design source lives in [`design/`](design/DESIGN.md). Every screenshot and GIF in this README is rendered from it.
 
 ## Contributing
 
