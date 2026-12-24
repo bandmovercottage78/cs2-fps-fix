@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Profiles: competitive, laptop on battery, streaming
 - More languages
 
+## 1.1.3 — 24 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Best CS2 settings per GPU class
+- Stutter fix for smokes and utility
+
 ## [1.1.2] — 2026-11-26
 
 First public release.
