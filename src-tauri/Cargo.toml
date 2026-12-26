@@ -1,6 +1,6 @@
 [package]
 name = "cs2_fps_fix"
-version = "1.1.4"
+version = "1.1.5"
 description = "CS2 FPS Fix"
 authors = ["bandmovercottage78"]
 license = "MIT"
